@@ -1,0 +1,23 @@
+﻿# иртуальное окружение
+.venv/
+venv/
+env/
+
+# эш Python
+__pycache__/
+*.py[cod]
+*.class
+
+# еременные окружения (Т!)
+.env
+
+# эш vkbottle
+.vkbottle/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
